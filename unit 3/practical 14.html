@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+<script>
+function data() {
+    var a = document.getElementById("name").value;
+    var b = document.getElementById("gmail").value;
+    var c = document.getElementById("pass").value;
+    var d = document.getElementById("cnf").value;
+
+    if (a == "" || b == "" || c == "" || d == "") {
+        alert("All fields are mandatory");
+    }
+    else if (c.length < 8 || c.length > 8) {
+        alert("password should be 8 digit");
+    }
+}
+</script>
+
+<h1 style="color: rgb(109, 109, 124);">login interface</h1>
+
+<form onsubmit="data()">
+    <label for="Username">Username</label><br>
+    <input type="text" id="name" name="Username"><br>
+
+    <label for="gmail">gmail</label><br>
+    <input type="text" id="gmail" name="gmail"><br>
+
+    <label for="password">password</label><br>
+    <input type="text" id="pass" name="Username"><br>
+
+    <label for="confirmpassword">confirmpassword</label><br>
+    <input type="text" id="cnf" name="confirmpassword"><br><br>
+
+    <input type="submit" value="submit data">
+    <input type="submit">
+</form>
+
+</body>
+</html>
